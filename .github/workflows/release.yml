@@ -9,9 +9,9 @@ permissions:
 
 jobs:
   plugin_release:
-    uses: canxin121/agena/.github/workflows/plugin-release.yml@71981bb284f2cb4b45fa9dacc75d0075e28ab2eb
+    uses: canxin121/agena/.github/workflows/plugin-release.yml@09609d4b84152fae7fc196d5719d30f39473555c
     with:
       crate_name: "agena-plugin-template-cdylib"
       plugin_kind: "cdylib"
-      agena_ref: "71981bb284f2cb4b45fa9dacc75d0075e28ab2eb"
+      agena_ref: "09609d4b84152fae7fc196d5719d30f39473555c"
     secrets: inherit
