@@ -1,0 +1,17 @@
+schema_version = 1
+
+[plugin]
+id = "agena.template_cdylib"
+name = "Agena cdylib Plugin Template"
+description = "Production-ready Agena cdylib plugin repository template and release fixture."
+version = "cargo"
+kind = "cdylib"
+repository = "https://github.com/canxin121/agena-plugin-template-rust-cdylib"
+
+license = "Apache-2.0"
+category = "development"
+tags = ["example", "template"]
+min_agena_version = ">=0.1.0"
+
+[release]
+include = ["README.md", "LICENSE"]

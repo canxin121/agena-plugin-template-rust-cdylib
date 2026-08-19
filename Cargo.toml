@@ -1,0 +1,24 @@
+[package]
+name = "agena-plugin-template-cdylib"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.97"
+license = "Apache-2.0"
+description = "Production-ready Agena cdylib plugin repository template and release fixture."
+repository = "https://github.com/canxin121/agena-plugin-template-rust-cdylib"
+
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+agena-plugin-sdk = { git = "https://github.com/canxin121/agena", rev = "ab0b79175ce33508f47161076c298cfcaf1a0af5", features = ["cdylib"] }
+abi_stable = "0.11.3"
+async-trait = "0.1"
+schemars = "1.2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "io-std", "io-util"] }
+
+[package.metadata.cargo-machete]
+ignored = ["abi_stable", "async-trait", "schemars", "serde", "serde_json", "tokio"]

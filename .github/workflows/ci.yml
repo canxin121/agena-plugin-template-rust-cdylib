@@ -1,0 +1,12 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main, master]
+
+jobs:
+  plugin_ci:
+    uses: canxin121/agena/.github/workflows/plugin-ci.yml@ab0b79175ce33508f47161076c298cfcaf1a0af5
+    with:
+      agena_ref: "ab0b79175ce33508f47161076c298cfcaf1a0af5"
