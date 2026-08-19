@@ -53,7 +53,7 @@ dependencies = [
 [[package]]
 name = "agena-domain"
 version = "0.1.0"
-source = "git+https://github.com/canxin121/agena?rev=ab0b79175ce33508f47161076c298cfcaf1a0af5#ab0b79175ce33508f47161076c298cfcaf1a0af5"
+source = "git+https://github.com/canxin121/agena?rev=4784bff7356851b1e38bb877a66a42c9ea956450#4784bff7356851b1e38bb877a66a42c9ea956450"
 dependencies = [
  "agena-failure",
  "chrono",
@@ -71,7 +71,7 @@ dependencies = [
 [[package]]
 name = "agena-failure"
 version = "0.1.0"
-source = "git+https://github.com/canxin121/agena?rev=ab0b79175ce33508f47161076c298cfcaf1a0af5#ab0b79175ce33508f47161076c298cfcaf1a0af5"
+source = "git+https://github.com/canxin121/agena?rev=4784bff7356851b1e38bb877a66a42c9ea956450#4784bff7356851b1e38bb877a66a42c9ea956450"
 dependencies = [
  "serde",
  "serde_json",
@@ -81,7 +81,7 @@ dependencies = [
 [[package]]
 name = "agena-macro-core"
 version = "0.1.0"
-source = "git+https://github.com/canxin121/agena?rev=ab0b79175ce33508f47161076c298cfcaf1a0af5#ab0b79175ce33508f47161076c298cfcaf1a0af5"
+source = "git+https://github.com/canxin121/agena?rev=4784bff7356851b1e38bb877a66a42c9ea956450#4784bff7356851b1e38bb877a66a42c9ea956450"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -92,7 +92,7 @@ dependencies = [
 [[package]]
 name = "agena-macros"
 version = "0.1.0"
-source = "git+https://github.com/canxin121/agena?rev=ab0b79175ce33508f47161076c298cfcaf1a0af5#ab0b79175ce33508f47161076c298cfcaf1a0af5"
+source = "git+https://github.com/canxin121/agena?rev=4784bff7356851b1e38bb877a66a42c9ea956450#4784bff7356851b1e38bb877a66a42c9ea956450"
 dependencies = [
  "agena-macro-core",
  "proc-macro2",
@@ -104,7 +104,7 @@ dependencies = [
 [[package]]
 name = "agena-plugin-contracts"
 version = "0.1.0"
-source = "git+https://github.com/canxin121/agena?rev=ab0b79175ce33508f47161076c298cfcaf1a0af5#ab0b79175ce33508f47161076c298cfcaf1a0af5"
+source = "git+https://github.com/canxin121/agena?rev=4784bff7356851b1e38bb877a66a42c9ea956450#4784bff7356851b1e38bb877a66a42c9ea956450"
 dependencies = [
  "regex",
  "serde",
@@ -114,7 +114,7 @@ dependencies = [
 [[package]]
 name = "agena-plugin-sdk"
 version = "0.1.0"
-source = "git+https://github.com/canxin121/agena?rev=ab0b79175ce33508f47161076c298cfcaf1a0af5#ab0b79175ce33508f47161076c298cfcaf1a0af5"
+source = "git+https://github.com/canxin121/agena?rev=4784bff7356851b1e38bb877a66a42c9ea956450#4784bff7356851b1e38bb877a66a42c9ea956450"
 dependencies = [
  "abi_stable",
  "agena-domain",
@@ -152,7 +152,7 @@ dependencies = [
 [[package]]
 name = "agena-tool"
 version = "0.1.0"
-source = "git+https://github.com/canxin121/agena?rev=ab0b79175ce33508f47161076c298cfcaf1a0af5#ab0b79175ce33508f47161076c298cfcaf1a0af5"
+source = "git+https://github.com/canxin121/agena?rev=4784bff7356851b1e38bb877a66a42c9ea956450#4784bff7356851b1e38bb877a66a42c9ea956450"
 dependencies = [
  "agena-domain",
  "agena-failure",

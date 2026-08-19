@@ -12,7 +12,7 @@ repository = "https://github.com/canxin121/agena-plugin-template-rust-cdylib"
 crate-type = ["cdylib"]
 
 [dependencies]
-agena-plugin-sdk = { git = "https://github.com/canxin121/agena", rev = "ab0b79175ce33508f47161076c298cfcaf1a0af5", features = ["cdylib"] }
+agena-plugin-sdk = { git = "https://github.com/canxin121/agena", rev = "4784bff7356851b1e38bb877a66a42c9ea956450", features = ["cdylib"] }
 abi_stable = "0.11.3"
 async-trait = "0.1"
 schemars = "1.2"
