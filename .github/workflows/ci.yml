@@ -7,6 +7,6 @@ on:
 
 jobs:
   plugin_ci:
-    uses: canxin121/agena/.github/workflows/plugin-ci.yml@4784bff7356851b1e38bb877a66a42c9ea956450
+    uses: canxin121/agena/.github/workflows/plugin-ci.yml@71981bb284f2cb4b45fa9dacc75d0075e28ab2eb
     with:
-      agena_ref: "4784bff7356851b1e38bb877a66a42c9ea956450"
+      agena_ref: "71981bb284f2cb4b45fa9dacc75d0075e28ab2eb"
